@@ -1,0 +1,10 @@
+{
+  "files": {
+    "requirements.md": "problem.md",
+    "metadata.json": "metadata.json",
+    "reference/implementation.patch": "solution.patch",
+    "tests/test_generated.py": "tests/test_generated.py",
+    "validation/quality_report.json": "validation/quality_report.json"
+  },
+  "include_baseline_bundle": false
+}

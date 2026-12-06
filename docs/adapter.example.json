@@ -1,0 +1,11 @@
+{
+  "module": "your_package.search",
+  "function": "search",
+  "file": "your_package/search.py",
+  "schema": {"title": "str", "brand": "str", "price": "int"},
+  "native_tests": ["-m", "pytest", "-q"],
+  "contract_evidence": "README.md",
+  "full_results_verified": true,
+  "context_files": [],
+  "features": ["exclude_brand", "order_price", "unique_brand", "order_price__unique_brand"]
+}
