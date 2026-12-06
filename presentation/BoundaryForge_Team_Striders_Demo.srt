@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:06,300
+Welcome to BoundaryForge, built by Team Striders — Madugula Vasudha and Phanisri Yemineni —
+
+2
+00:00:06,300 --> 00:00:11,190
+for the Innodata AI Hackathon 2026 Coding Task Factory track.
+
+3
+00:00:11,190 --> 00:00:16,920
+Conventional coding benchmarks write a solution patch first and extract biased tests afterward.
+
+4
+00:00:16,920 --> 00:00:26,850
+BoundaryForge uses an Oracle-First grammar on Pallets Click 8.5.1, accepting 5 out of 5 feature tasks and 10 out of 10 Harbor Docker trials.
+
+5
+00:00:26,850 --> 00:00:34,160
+In Repository Explorer, BoundaryForge connects cleanly to Pallets Click 8.5.1 at its pinned commit,
+
+6
+00:00:34,160 --> 00:00:42,360
+preserving all 2,357 native pytest regression tests untouched alongside our legacy Toolz and NetworkX adapters.
+
+7
+00:00:42,360 --> 00:00:50,820
+In Task Factory, deterministic Python AST analysis probes Click internals to synthesize five distinct CLI tasks:
+
+8
+00:00:50,820 --> 00:00:58,560
+exclusive option groups, group aliases, hidden-if predicates, bounded prompt retries, and canonical choice aliases.
+
+9
+00:00:58,560 --> 00:01:07,480
+In Oracle Studio, specifications compile into core behavior, preservation, and cross-option interactions before candidate code exists.
+
+10
+00:01:07,480 --> 00:01:13,420
+Both valid reference and alternative implementations pass equally with zero test leakage.
+
+11
+00:01:13,420 --> 00:01:21,620
+In Validation Lab, every benchmark runs inside isolated Harbor v0.25.0 Linux Docker containers.
+
+12
+00:01:21,620 --> 00:01:29,120
+All five tasks score zero point zero on baseline containers and one point zero on verified Oracle solutions.
+
+13
+00:01:29,120 --> 00:01:37,770
+Before admission, each task rejects four semantic fault classes — missing, partial, changed defaults, and broken interactions —
+
+14
+00:01:37,770 --> 00:01:43,040
+catching all 20 out of 20 synthetic defects during local isolated verification.
+
+15
+00:01:43,040 --> 00:01:49,530
+Research Analytics separates official Click and Harbor evidence from our preliminary 24-mutant ablation,
+
+16
+00:01:49,530 --> 00:01:55,900
+where BoundaryForge detected 24 out of 24 defects compared to zero with native regression alone.
+
+17
+00:01:55,900 --> 00:02:01,390
+Task Library exposes every Harbor container file ready for automated evaluation.
+
+18
+00:02:01,390 --> 00:02:07,160
+BoundaryForge — generate with precision, evaluate with evidence. Thank you from Team Striders!
