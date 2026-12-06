@@ -1,0 +1,235 @@
+{
+  "docker_engine": "29.6.2 linux",
+  "harbor_version": "0.25.0",
+  "tasks_count": 5,
+  "trials_passed": 10,
+  "trials_total": 10,
+  "all_passed": true,
+  "tasks": [
+    {
+      "task": "click-choice-aliases",
+      "nop": {
+        "task": "click-choice-aliases",
+        "agent": "nop",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-choice-aliases -a nop -k 1 -o runs\\harbor_matrix\\click-choice-aliases\\nop --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 71.45,
+        "reward": 0.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 1,
+          "feature_passed": 0,
+          "feature_failed": 4,
+          "reward": 0.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 42s\nResults written to \nruns\\harbor_matrix\\click-choice-aliases\\nop\\2026-12-06__02-01-27\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-choice-aliases\\nop`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-choice-aliases\\nop\\2026-12-06__02-01-27`\n",
+        "stderr_tail": ""
+      },
+      "oracle": {
+        "task": "click-choice-aliases",
+        "agent": "oracle",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-choice-aliases -a oracle -k 1 -o runs\\harbor_matrix\\click-choice-aliases\\oracle --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 43.78,
+        "reward": 1.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 0,
+          "feature_passed": 4,
+          "feature_failed": 0,
+          "reward": 1.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 24s\nResults written to \nruns\\harbor_matrix\\click-choice-aliases\\oracle\\2026-12-06__02-02-30\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-choice-aliases\\oracle`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-choice-aliases\\oracle\\2026-12-06__02-02-30`\n",
+        "stderr_tail": ""
+      },
+      "nop_passed": true,
+      "oracle_passed": true
+    },
+    {
+      "task": "click-group-aliases",
+      "nop": {
+        "task": "click-group-aliases",
+        "agent": "nop",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-group-aliases -a nop -k 1 -o runs\\harbor_matrix\\click-group-aliases\\nop --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 21.87,
+        "reward": 0.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 1,
+          "feature_passed": 0,
+          "feature_failed": 4,
+          "reward": 0.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 19s\nResults written to \nruns\\harbor_matrix\\click-group-aliases\\nop\\2026-12-06__02-02-58\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-group-aliases\\nop`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-group-aliases\\nop\\2026-12-06__02-02-58`\n",
+        "stderr_tail": ""
+      },
+      "oracle": {
+        "task": "click-group-aliases",
+        "agent": "oracle",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-group-aliases -a oracle -k 1 -o runs\\harbor_matrix\\click-group-aliases\\oracle --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 22.86,
+        "reward": 1.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 0,
+          "feature_passed": 4,
+          "feature_failed": 0,
+          "reward": 1.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 20s\nResults written to \nruns\\harbor_matrix\\click-group-aliases\\oracle\\2026-12-06__02-03-20\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-group-aliases\\oracle`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-group-aliases\\oracle\\2026-12-06__02-03-20`\n",
+        "stderr_tail": ""
+      },
+      "nop_passed": true,
+      "oracle_passed": true
+    },
+    {
+      "task": "click-help-hidden-if",
+      "nop": {
+        "task": "click-help-hidden-if",
+        "agent": "nop",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-help-hidden-if -a nop -k 1 -o runs\\harbor_matrix\\click-help-hidden-if\\nop --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 24.29,
+        "reward": 0.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 1,
+          "feature_passed": 0,
+          "feature_failed": 4,
+          "reward": 0.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 21s\nResults written to \nruns\\harbor_matrix\\click-help-hidden-if\\nop\\2026-12-06__02-03-43\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-help-hidden-if\\nop`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-help-hidden-if\\nop\\2026-12-06__02-03-43`\n",
+        "stderr_tail": ""
+      },
+      "oracle": {
+        "task": "click-help-hidden-if",
+        "agent": "oracle",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-help-hidden-if -a oracle -k 1 -o runs\\harbor_matrix\\click-help-hidden-if\\oracle --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 27.76,
+        "reward": 1.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 0,
+          "feature_passed": 4,
+          "feature_failed": 0,
+          "reward": 1.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 24s\nResults written to \nruns\\harbor_matrix\\click-help-hidden-if\\oracle\\2026-12-06__02-04-08\\result.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-help-hidden-if\\oracle`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-help-hidden-if\\oracle\\2026-12-06__02-04-08`\n",
+        "stderr_tail": ""
+      },
+      "nop_passed": true,
+      "oracle_passed": true
+    },
+    {
+      "task": "click-option-exclusive-group",
+      "nop": {
+        "task": "click-option-exclusive-group",
+        "agent": "nop",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-option-exclusive-group -a nop -k 1 -o runs\\harbor_matrix\\click-option-exclusive-group\\nop --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 23.63,
+        "reward": 0.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 1,
+          "feature_passed": 0,
+          "feature_failed": 4,
+          "reward": 0.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 20s\nResults written to \nruns\\harbor_matrix\\click-option-exclusive-group\\nop\\2026-12-06__02-04-35\\result\n.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-option-exclusive-group\\nop`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-option-exclusive-group\\nop\\2026-12-06__02-04-35`\n",
+        "stderr_tail": ""
+      },
+      "oracle": {
+        "task": "click-option-exclusive-group",
+        "agent": "oracle",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-option-exclusive-group -a oracle -k 1 -o runs\\harbor_matrix\\click-option-exclusive-group\\oracle --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 24.11,
+        "reward": 1.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 0,
+          "feature_passed": 4,
+          "feature_failed": 0,
+          "reward": 1.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 21s\nResults written to \nruns\\harbor_matrix\\click-option-exclusive-group\\oracle\\2026-12-06__02-04-59\\res\nult.json\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-option-exclusive-group\\oracle`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-option-exclusive-group\\oracle\\2026-12-06__02-04-59`\n",
+        "stderr_tail": ""
+      },
+      "nop_passed": true,
+      "oracle_passed": true
+    },
+    {
+      "task": "click-prompt-max-retries",
+      "nop": {
+        "task": "click-prompt-max-retries",
+        "agent": "nop",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-prompt-max-retries -a nop -k 1 -o runs\\harbor_matrix\\click-prompt-max-retries\\nop --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 23.55,
+        "reward": 0.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 1,
+          "feature_passed": 0,
+          "feature_failed": 4,
+          "reward": 0.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 21s\nResults written to \nruns\\harbor_matrix\\click-prompt-max-retries\\nop\\2026-12-06__02-05-23\\result.jso\nn\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-prompt-max-retries\\nop`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-prompt-max-retries\\nop\\2026-12-06__02-05-23`\n",
+        "stderr_tail": ""
+      },
+      "oracle": {
+        "task": "click-prompt-max-retries",
+        "agent": "oracle",
+        "command": "E:\\BoundaryForge_v2\\.venv_harbor\\Scripts\\harbor.exe run -p E:\\BoundaryForge_v2\\tasks\\click-prompt-max-retries -a oracle -k 1 -o runs\\harbor_matrix\\click-prompt-max-retries\\oracle --no-delete -y",
+        "exit_code": 0,
+        "elapsed_seconds": 26.72,
+        "reward": 1.0,
+        "verifier_summary": {
+          "native_regression_exit": 0,
+          "preservation_exit": 0,
+          "pass_to_pass_exit": 0,
+          "fail_to_pass_exit": 0,
+          "feature_passed": 4,
+          "feature_failed": 0,
+          "reward": 1.0
+        },
+        "exception_info": null,
+        "stdout_tail": "\u2502 Reward \u2502 Count \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 23s\nResults written to \nruns\\harbor_matrix\\click-prompt-max-retries\\oracle\\2026-12-06__02-05-47\\result.\njson\nInspect results by running `harbor view \nruns\\harbor_matrix\\click-prompt-max-retries\\oracle`\nShare results by running `harbor upload \nruns\\harbor_matrix\\click-prompt-max-retries\\oracle\\2026-12-06__02-05-47`\n",
+        "stderr_tail": ""
+      },
+      "nop_passed": true,
+      "oracle_passed": true
+    }
+  ]
+}

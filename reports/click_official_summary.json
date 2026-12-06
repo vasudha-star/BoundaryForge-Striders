@@ -1,0 +1,402 @@
+{
+  "repository": "Click 8.5.1",
+  "repository_url": "https://github.com/pallets/click",
+  "tag": "8.5.1",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "provider": "click-grammar",
+  "scope": "Official Competition Evaluation",
+  "attempted": 5,
+  "accepted": 5,
+  "tasks": [
+    {
+      "task": "click-option-exclusive-group",
+      "rule": "exclusive_group",
+      "subsystem": "Parameter Parsing & Constraint Enforcement",
+      "accepted": true,
+      "elapsed_seconds": 46.38,
+      "gates": {
+        "baseline_legacy_pass": true,
+        "baseline_feature_rejected": true,
+        "nontrivial_feature_delta": true,
+        "reference_pass": true,
+        "alternative_pass": true,
+        "missing_rejected": true,
+        "no_infrastructure_failures": true,
+        "verified_faults_rejected": true,
+        "repeatable": true,
+        "frozen_oracle_unchanged": true
+      },
+      "matrix": [
+        {
+          "variant": "missing",
+          "witness_mismatches": 16,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "reference",
+          "witness_mismatches": 0,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "alternative",
+          "witness_mismatches": 0,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "partial",
+          "witness_mismatches": 1,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "default_changed",
+          "witness_mismatches": 4,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "interaction",
+          "witness_mismatches": 1,
+          "cases": 17,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        }
+      ],
+      "scores": {
+        "witness": {
+          "invalid_detected": 4,
+          "invalid_total": 4,
+          "valid_accepted": 2,
+          "valid_total": 2
+        }
+      },
+      "test_budget": 17
+    },
+    {
+      "task": "click-group-aliases",
+      "rule": "group_aliases",
+      "subsystem": "Command Group Resolution & Deprecation Warning",
+      "accepted": true,
+      "elapsed_seconds": 32.86,
+      "gates": {
+        "baseline_legacy_pass": true,
+        "baseline_feature_rejected": true,
+        "nontrivial_feature_delta": true,
+        "reference_pass": true,
+        "alternative_pass": true,
+        "missing_rejected": true,
+        "no_infrastructure_failures": true,
+        "verified_faults_rejected": true,
+        "repeatable": true,
+        "frozen_oracle_unchanged": true
+      },
+      "matrix": [
+        {
+          "variant": "missing",
+          "witness_mismatches": 12,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "reference",
+          "witness_mismatches": 0,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "alternative",
+          "witness_mismatches": 0,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "partial",
+          "witness_mismatches": 4,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "default_changed",
+          "witness_mismatches": 3,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "interaction",
+          "witness_mismatches": 3,
+          "cases": 12,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        }
+      ],
+      "scores": {
+        "witness": {
+          "invalid_detected": 4,
+          "invalid_total": 4,
+          "valid_accepted": 2,
+          "valid_total": 2
+        }
+      },
+      "test_budget": 12
+    },
+    {
+      "task": "click-help-hidden-if",
+      "rule": "hidden_if",
+      "subsystem": "Context-Aware Help Projection",
+      "accepted": true,
+      "elapsed_seconds": 43.57,
+      "gates": {
+        "baseline_legacy_pass": true,
+        "baseline_feature_rejected": true,
+        "nontrivial_feature_delta": true,
+        "reference_pass": true,
+        "alternative_pass": true,
+        "missing_rejected": true,
+        "no_infrastructure_failures": true,
+        "verified_faults_rejected": true,
+        "repeatable": true,
+        "frozen_oracle_unchanged": true
+      },
+      "matrix": [
+        {
+          "variant": "missing",
+          "witness_mismatches": 8,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "reference",
+          "witness_mismatches": 0,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "alternative",
+          "witness_mismatches": 0,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "partial",
+          "witness_mismatches": 1,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "default_changed",
+          "witness_mismatches": 1,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "interaction",
+          "witness_mismatches": 2,
+          "cases": 10,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        }
+      ],
+      "scores": {
+        "witness": {
+          "invalid_detected": 4,
+          "invalid_total": 4,
+          "valid_accepted": 2,
+          "valid_total": 2
+        }
+      },
+      "test_budget": 10
+    },
+    {
+      "task": "click-prompt-max-retries",
+      "rule": "max_retries",
+      "subsystem": "Interactive Prompt Retry Policy",
+      "accepted": true,
+      "elapsed_seconds": 53.84,
+      "gates": {
+        "baseline_legacy_pass": true,
+        "baseline_feature_rejected": true,
+        "nontrivial_feature_delta": true,
+        "reference_pass": true,
+        "alternative_pass": true,
+        "missing_rejected": true,
+        "no_infrastructure_failures": true,
+        "verified_faults_rejected": true,
+        "repeatable": true,
+        "frozen_oracle_unchanged": true
+      },
+      "matrix": [
+        {
+          "variant": "missing",
+          "witness_mismatches": 12,
+          "cases": 14,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "reference",
+          "witness_mismatches": 0,
+          "cases": 14,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "alternative",
+          "witness_mismatches": 0,
+          "cases": 14,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "partial",
+          "witness_mismatches": 1,
+          "cases": 14,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "default_changed",
+          "witness_mismatches": 6,
+          "cases": 14,
+          "native_exit": 1,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "interaction",
+          "witness_mismatches": 5,
+          "cases": 14,
+          "native_exit": 1,
+          "accepted_by_gate": false,
+          "infra_error": null
+        }
+      ],
+      "scores": {
+        "witness": {
+          "invalid_detected": 4,
+          "invalid_total": 4,
+          "valid_accepted": 2,
+          "valid_total": 2
+        }
+      },
+      "test_budget": 14
+    },
+    {
+      "task": "click-choice-aliases",
+      "rule": "choice_aliases",
+      "subsystem": "Typed Input Normalization",
+      "accepted": true,
+      "elapsed_seconds": 47.94,
+      "gates": {
+        "baseline_legacy_pass": true,
+        "baseline_feature_rejected": true,
+        "nontrivial_feature_delta": true,
+        "reference_pass": true,
+        "alternative_pass": true,
+        "missing_rejected": true,
+        "no_infrastructure_failures": true,
+        "verified_faults_rejected": true,
+        "repeatable": true,
+        "frozen_oracle_unchanged": true
+      },
+      "matrix": [
+        {
+          "variant": "missing",
+          "witness_mismatches": 12,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "reference",
+          "witness_mismatches": 0,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "alternative",
+          "witness_mismatches": 0,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": true,
+          "infra_error": null
+        },
+        {
+          "variant": "partial",
+          "witness_mismatches": 3,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "default_changed",
+          "witness_mismatches": 1,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        },
+        {
+          "variant": "interaction",
+          "witness_mismatches": 1,
+          "cases": 13,
+          "native_exit": 0,
+          "accepted_by_gate": false,
+          "infra_error": null
+        }
+      ],
+      "scores": {
+        "witness": {
+          "invalid_detected": 4,
+          "invalid_total": 4,
+          "valid_accepted": 2,
+          "valid_total": 2
+        }
+      },
+      "test_budget": 13
+    }
+  ]
+}

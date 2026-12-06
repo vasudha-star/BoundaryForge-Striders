@@ -1,0 +1,2 @@
+"""BoundaryForge Aurora dashboard pages."""
+
