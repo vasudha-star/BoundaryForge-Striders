@@ -1,0 +1,10 @@
+{
+  "name": "NetworkX 3.6.1",
+  "module": "networkx.utils.misc",
+  "file": "networkx/utils/misc.py",
+  "native_tests": ["-m", "pytest", "-q", "networkx/utils/tests/test_misc.py", "networkx/algorithms/traversal/tests", "networkx/algorithms/tests/test_simple_paths.py", "--disable-warnings", "-p", "no:cacheprovider"],
+  "timeout": 40,
+  "capabilities": [
+    {"function": "pairwise", "signature": ["iterable", "cyclic"], "profile": "pairwise", "eligible_rules": ["stride"], "evidence": "NetworkX pairwise exposes successive pairs and an optional closing cyclic pair. A step option allows sparse sampling of edge/path pairs while preserving the closing-pair policy and iterator semantics."}
+  ]
+}

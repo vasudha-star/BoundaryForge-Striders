@@ -1,0 +1,50 @@
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1433,7 +1433,7 @@
+             for param in self.get_params(ctx):
+                 if (
+                     not isinstance(param, Option)
+-                    or param.hidden
++                    or param.is_hidden(ctx)
+                     or (
+                         not param.multiple
+                         and ctx.get_parameter_source(param.name)
+@@ -2967,6 +2967,7 @@
+     prompt_required: bool
+     hide_input: bool
+     hidden: bool
++    hidden_if: t.Callable[[Context], bool] | None
+ 
+     _flag_needs_value: bool
+     is_flag: bool
+@@ -2996,6 +2997,7 @@
+         type: types.ParamType[t.Any] | t.Any | None = None,
+         help: str | None = None,
+         hidden: bool = False,
++        hidden_if: t.Callable[[Context], bool] | None = None,
+         show_choices: bool = True,
+         show_envvar: bool = False,
+         deprecated: bool | str = False,
+@@ -3027,6 +3029,9 @@
+         self.prompt_required = prompt_required
+         self.hide_input = hide_input
+         self.hidden = hidden
++        if hidden_if is not None and not callable(hidden_if):
++            raise TypeError("'hidden_if' must be callable or None.")
++        self.hidden_if = hidden_if
+ 
+         # Phase 2: flag-kind inference.
+         self.is_flag, self._flag_needs_value = self._infer_flag_kind(
+@@ -3395,8 +3400,11 @@
+ 
+         return ("; " if any_prefix_is_slash else " / ").join(rv)
+ 
++    def is_hidden(self, ctx: Context) -> bool:
++        return bool(self.hidden or (self.hidden_if is not None and self.hidden_if(ctx)))
++
+     def get_help_record(self, ctx: Context) -> tuple[str, str] | None:
+-        if self.hidden:
++        if self.is_hidden(ctx):
+             return None
+ 
+         help = self.help or ""

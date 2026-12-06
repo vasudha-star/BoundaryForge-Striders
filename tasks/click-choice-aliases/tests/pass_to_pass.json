@@ -1,0 +1,8 @@
+{
+  "tests": [
+    "tests/test_preservation.py::test_choice_aliases_preservation_witnesses",
+    "tests/test_types",
+    "tests/test_options.py",
+    "tests/test_info_dict.py"
+  ]
+}

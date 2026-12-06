@@ -1,0 +1,54 @@
+{
+  "name": "Toolz 1.1.0",
+  "module": "toolz.itertoolz",
+  "file": "toolz/itertoolz.py",
+  "native_tests": [
+    "-m",
+    "pytest",
+    "-q",
+    "toolz/tests",
+    "toolz/sandbox/tests",
+    "--disable-warnings",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "timeout": 30,
+  "capabilities": [
+    {
+      "function": "sliding_window",
+      "eligible_rules": [
+        "stride"
+      ],
+      "evidence": "The public docstring defines overlapping windows for smoothing. Stride lets callers downsample windows without an extra iterator composition."
+    },
+    {
+      "function": "partition_all",
+      "eligible_rules": [
+        "complete"
+      ],
+      "evidence": "The public docstring explicitly retains a short final chunk. A drop-incomplete option lets callers configure batch policy at the same interface; partition is an existing separate API."
+    },
+    {
+      "function": "interleave",
+      "eligible_rules": [
+        "shortest"
+      ],
+      "evidence": "The public docstring demonstrates uneven-length inputs and lazy iteration. A shortest-round option supports synchronized sources without emitting partial rounds.",
+      "companion": "toolz/curried/__init__.py"
+    },
+    {
+      "function": "pluck",
+      "eligible_rules": [
+        "skip_missing"
+      ],
+      "evidence": "The public docstring supports single/multiple indices and optional default values. An omit-record policy supports sparse datasets without introducing placeholder values."
+    },
+    {
+      "function": "unique",
+      "eligible_rules": [
+        "occurrences"
+      ],
+      "evidence": "The public docstring defines stable uniqueness and a key callable. A bounded-per-key occurrence policy generalizes one-per-key deduplication for sampling and grouping workflows."
+    }
+  ]
+}

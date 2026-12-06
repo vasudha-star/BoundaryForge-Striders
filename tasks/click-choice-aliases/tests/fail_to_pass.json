@@ -1,0 +1,8 @@
+{
+  "tests": [
+    "tests/test_feature.py::test_choice_aliases_core_behavior",
+    "tests/test_feature.py::test_choice_aliases_boundary_and_errors",
+    "tests/test_feature.py::test_choice_aliases_subsystem_interaction",
+    "tests/test_feature.py::test_choice_aliases_backward_compat_defaults_and_help"
+  ]
+}

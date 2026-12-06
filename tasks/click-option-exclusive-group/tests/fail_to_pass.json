@@ -1,0 +1,8 @@
+{
+  "tests": [
+    "tests/test_feature.py::test_exclusive_group_core_behavior",
+    "tests/test_feature.py::test_exclusive_group_boundary_and_errors",
+    "tests/test_feature.py::test_exclusive_group_subsystem_interaction",
+    "tests/test_feature.py::test_exclusive_group_backward_compat_defaults_and_help"
+  ]
+}

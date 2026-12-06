@@ -1,0 +1,5 @@
+# Test harness only; the bundled release snapshots provide the source code.
+pytest==9.0.2
+# Optional scientific dependencies used by some NetworkX native tests.
+numpy==2.3.5
+scipy==1.17.0

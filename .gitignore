@@ -1,0 +1,33 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.venv_harbor/
+.pytest_cache/
+real_sources/click_upstream/
+
+# Secrets & local machine config
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary browser & execution artifacts
+.playwright/
+*.log
+runs/*
+
+# Preserve latest verified official & preliminary runs, held-out results, and pre-fix diagnostic evidence
+!runs/click_official/
+!runs/harbor_matrix/
+!runs/toolz_improved/
+!runs/networkx_improved/
+!runs/heldout_eval_results_v2.json
+!runs/initial_verification/

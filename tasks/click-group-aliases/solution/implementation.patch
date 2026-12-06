@@ -1,0 +1,80 @@
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1726,6 +1726,8 @@
+     subcommand_metavar: str
+     chain: bool
+     _result_callback: t.Callable[..., t.Any] | None
++    aliases: dict[str, str]
++    deprecated_aliases: set[str]
+ 
+     def __init__(
+         self,
+@@ -1738,6 +1740,8 @@
+         subcommand_metavar: str | None = None,
+         chain: bool = False,
+         result_callback: t.Callable[..., t.Any] | None = None,
++        aliases: cabc.Mapping[str, str] | None = None,
++        deprecated_aliases: cabc.Collection[str] | None = None,
+         **kwargs: t.Any,
+     ) -> None:
+         super().__init__(name, **kwargs)
+@@ -1771,6 +1775,8 @@
+ 
+         self.subcommand_metavar = subcommand_metavar
+         self.chain = chain
++        self.aliases = dict(aliases) if aliases is not None else {}
++        self.deprecated_aliases = set(deprecated_aliases) if deprecated_aliases is not None else set()
+         # The result callback that is stored. This can be set or
+         # overridden with the :func:`result_callback` decorator.
+         self._result_callback = result_callback
+@@ -2088,16 +2094,42 @@
+     def resolve_command(
+         self, ctx: Context, args: list[str]
+     ) -> tuple[str | None, Command | None, list[str]]:
+-        cmd_name = make_str(args[0])
+-
+-        # Get the command
++        raw_cmd_name = make_str(args[0])
++        cmd_name = raw_cmd_name
++        used_alias: str | None = None
++
+         cmd = self.get_command(ctx, cmd_name)
+-
+-        # If we can't find the command but there is a normalization
+-        # function available, we try with that one.
++        if cmd is None and cmd_name in self.aliases:
++            target_name = self.aliases[cmd_name]
++            cmd = self.get_command(ctx, target_name)
++            if cmd is not None:
++                used_alias = cmd_name
++                cmd_name = target_name
++
+         if cmd is None and ctx.token_normalize_func is not None:
+-            cmd_name = ctx.token_normalize_func(cmd_name)
+-            cmd = self.get_command(ctx, cmd_name)
++            norm_name = ctx.token_normalize_func(raw_cmd_name)
++            cmd = self.get_command(ctx, norm_name)
++            if cmd is not None:
++                cmd_name = norm_name
++            else:
++                norm_aliases = {ctx.token_normalize_func(k): v for k, v in self.aliases.items()}
++                if norm_name in norm_aliases:
++                    target_name = norm_aliases[norm_name]
++                    cmd = self.get_command(ctx, target_name)
++                    if cmd is not None:
++                        used_alias = raw_cmd_name
++                        cmd_name = target_name
++
++        if cmd is not None and used_alias is not None and not ctx.resilient_parsing:
++            norm_dep = (
++                {ctx.token_normalize_func(a) for a in self.deprecated_aliases}
++                if ctx.token_normalize_func is not None
++                else self.deprecated_aliases
++            )
++            alias_check = ctx.token_normalize_func(used_alias) if ctx.token_normalize_func is not None else used_alias
++            if used_alias in self.deprecated_aliases or alias_check in norm_dep:
++                msg = f"DeprecationWarning: The command alias {used_alias!r} is deprecated; use {cmd_name!r} instead."
++                echo(style(msg, fg="red"), err=True)
+ 
+         # If we don't find the command we want to show an error message
+         # to the user that it was not provided.  However, there is

@@ -1,0 +1,8 @@
+{
+  "tests": [
+    "tests/test_feature.py::test_max_retries_core_behavior",
+    "tests/test_feature.py::test_max_retries_boundary_and_errors",
+    "tests/test_feature.py::test_max_retries_subsystem_interaction",
+    "tests/test_feature.py::test_max_retries_backward_compat_defaults_and_help"
+  ]
+}

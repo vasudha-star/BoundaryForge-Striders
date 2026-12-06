@@ -1,0 +1,9 @@
+{
+  "tests": [
+    "tests/test_preservation.py::test_hidden_if_preservation_witnesses",
+    "tests/test_formatting.py",
+    "tests/test_options.py",
+    "tests/test_context.py",
+    "tests/test_info_dict.py"
+  ]
+}

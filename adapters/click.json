@@ -1,0 +1,114 @@
+{
+  "name": "Click 8.5.1",
+  "repository_url": "https://github.com/pallets/click",
+  "tag": "8.5.1",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "license": "BSD-3-Clause",
+  "python_requires": ">=3.11",
+  "module": "click",
+  "src_root": "src",
+  "native_tests": [
+    "-m",
+    "pytest",
+    "-q",
+    "tests",
+    "-p",
+    "no:cacheprovider"
+  ],
+  "regression_test_files": [
+    "tests/test_options.py",
+    "tests/test_commands.py",
+    "tests/test_formatting.py",
+    "tests/test_termui.py",
+    "tests/test_types",
+    "tests/test_parser.py",
+    "tests/test_defaults.py",
+    "tests/test_info_dict.py"
+  ],
+  "timeout": 180,
+  "capabilities": [
+    {
+      "task_slug": "click-option-exclusive-group",
+      "symbol": "Option",
+      "module": "click.core",
+      "file": "src/click/core.py",
+      "subsystem": "Parameter Parsing & Constraint Enforcement",
+      "eligible_rules": [
+        "exclusive_group"
+      ],
+      "evidence": "Click options can arbitrate shared variable names, but options with distinct names cannot declare mutual exclusion across CLI flags and environment variables.",
+      "regression_files": [
+        "tests/test_options.py",
+        "tests/test_parser.py",
+        "tests/test_defaults.py",
+        "tests/test_info_dict.py"
+      ]
+    },
+    {
+      "task_slug": "click-group-aliases",
+      "symbol": "Group",
+      "module": "click.core",
+      "file": "src/click/core.py",
+      "subsystem": "Command Group Resolution & Deprecation Warning",
+      "eligible_rules": [
+        "group_aliases"
+      ],
+      "evidence": "Click Group maps subcommand names 1-to-1 in commands dict with no declarative alias routing or deprecated-alias warning emission.",
+      "regression_files": [
+        "tests/test_commands.py",
+        "tests/test_chain.py",
+        "tests/test_deprecations.py",
+        "tests/test_info_dict.py"
+      ]
+    },
+    {
+      "task_slug": "click-help-hidden-if",
+      "symbol": "Option",
+      "module": "click.core",
+      "file": "src/click/core.py",
+      "subsystem": "Context-Aware Help Projection",
+      "eligible_rules": [
+        "hidden_if"
+      ],
+      "evidence": "Click Option.hidden only supports a static boolean, preventing context-driven conditional visibility in generated help output.",
+      "regression_files": [
+        "tests/test_formatting.py",
+        "tests/test_options.py",
+        "tests/test_context.py",
+        "tests/test_info_dict.py"
+      ]
+    },
+    {
+      "task_slug": "click-prompt-max-retries",
+      "symbol": "prompt",
+      "module": "click.termui",
+      "file": "src/click/termui.py",
+      "subsystem": "Interactive Prompt Retry Policy",
+      "eligible_rules": [
+        "max_retries"
+      ],
+      "evidence": "click.prompt loops unboundedly on conversion errors and confirmation mismatches instead of allowing callers to enforce a finite retry budget.",
+      "regression_files": [
+        "tests/test_termui.py",
+        "tests/test_options.py"
+      ]
+    },
+    {
+      "task_slug": "click-choice-aliases",
+      "symbol": "Choice",
+      "module": "click.types",
+      "file": "src/click/types.py",
+      "subsystem": "Typed Input Normalization",
+      "eligible_rules": [
+        "choice_aliases"
+      ],
+      "evidence": "click.Choice accepts exact or case-folded choice values but lacks canonical alias normalization while keeping help metavars restricted to canonical values.",
+      "regression_files": [
+        "tests/test_types",
+        "tests/test_options.py",
+        "tests/test_info_dict.py"
+      ]
+    }
+  ]
+}
+

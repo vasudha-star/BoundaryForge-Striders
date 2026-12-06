@@ -1,0 +1,54 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -371,12 +371,20 @@
+ 
+     choices: tuple[_ValueT_co, ...]
+     case_sensitive: bool
++    aliases: dict[str, _ValueT_co]
+ 
+     def __init__(
+-        self, choices: cabc.Iterable[_ValueT_co], case_sensitive: bool = True
++        self,
++        choices: cabc.Iterable[_ValueT_co],
++        case_sensitive: bool = True,
++        aliases: cabc.Mapping[str, _ValueT_co] | None = None,
+     ) -> None:
+         self.choices = tuple(choices)
+         self.case_sensitive = case_sensitive
++        self.aliases = dict(aliases) if aliases is not None else {}
++        for _alias, _target in self.aliases.items():
++            if _target not in self.choices:
++                raise ValueError(f"Alias {_alias!r} maps to unknown choice {_target!r}.")
+ 
+     def to_info_dict(self) -> ChoiceInfoDict[_ValueT_co]:
+         return {
+@@ -462,18 +470,17 @@
+         normed_value = self.normalize_choice(choice=value, ctx=ctx)
+         normalized_mapping = self._normalized_mapping(ctx=ctx)
+ 
+-        try:
+-            return next(
+-                original
+-                for original, normalized in normalized_mapping.items()
+-                if normalized == normed_value
+-            )
+-        except StopIteration:
+-            self.fail(
+-                self.get_invalid_choice_message(value=value, ctx=ctx),
+-                param=param,
+-                ctx=ctx,
+-            )
++        for original, normalized in normalized_mapping.items():
++            if normalized == normed_value:
++                return original
++        for alias_key, target in self.aliases.items():
++            if self.normalize_choice(choice=alias_key, ctx=ctx) == normed_value:
++                return target
++        self.fail(
++            self.get_invalid_choice_message(value=value, ctx=ctx),
++            param=param,
++            ctx=ctx,
++        )
+ 
+     def get_invalid_choice_message(self, value: t.Any, ctx: Context | None) -> str:
+         """Get the error message when the given choice is invalid.

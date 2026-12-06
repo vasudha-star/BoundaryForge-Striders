@@ -1,0 +1,7 @@
+{
+  "tests": [
+    "tests/test_preservation.py::test_max_retries_preservation_witnesses",
+    "tests/test_termui.py",
+    "tests/test_options.py"
+  ]
+}

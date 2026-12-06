@@ -1,0 +1,22 @@
+schema_version = "1.4"
+
+[metadata]
+task_id = "click-group-aliases"
+repository = "pallets/click"
+repository_url = "https://github.com/pallets/click"
+release = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+subsystem = "Command Group Resolution & Deprecation Warning"
+transformation_family = "Command Resolution & Output Augmentation"
+rule = "group_aliases"
+generator = "BoundaryForge v2.0 (BTG + BWE)"
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 600.0

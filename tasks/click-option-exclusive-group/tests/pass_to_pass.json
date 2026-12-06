@@ -1,0 +1,9 @@
+{
+  "tests": [
+    "tests/test_preservation.py::test_exclusive_group_preservation_witnesses",
+    "tests/test_options.py",
+    "tests/test_parser.py",
+    "tests/test_defaults.py",
+    "tests/test_info_dict.py"
+  ]
+}
